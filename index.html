@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Генеалогическое дерево</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="app">
+    <h1>Определение родства</h1>
+
+    <div class="block">
+      <h2>Добавить связь</h2>
+      <input id="parentInput" placeholder="Родитель">
+      <input id="childInput" placeholder="Ребёнок">
+      <button id="addBtn">Добавить</button>
+    </div>
+
+    <div class="block">
+      <h2>Узнать родство</h2>
+      <input id="personA" placeholder="Человек A">
+      <input id="personB" placeholder="Человек B">
+      <button id="checkBtn">Определить</button>
+    </div>
+
+    <div id="result"></div>
+
+    <h2>Добавленные связи</h2>
+    <ul id="relationsList"></ul>
+  </div>
+
+  <!-- после компиляции TS подключи main.js -->
+  <script  src="main.js"></script>
+</body>
+</html>
